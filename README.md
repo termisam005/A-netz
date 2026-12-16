@@ -5,7 +5,7 @@
 + NetZ 탄소관리시스템 관리자 리액트환경 퍼블리싱입니다. (jsx, scss)
 
 ```
-- git clone http://git.uinetworks.kr/design/netz-publishing.git
+- git clone https://github.com/termisam005/A-netz.git
 - npm install
 - npm start
 ```
